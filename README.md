@@ -1,0 +1,1 @@
+# sscm-train-csharp-2025
